@@ -18,30 +18,27 @@ Målet har vært å bygge komponenter som ikke bare fungerer visuelt, men som og
 
 ## Komponenter
 
-- Button
+#Button
 
 En gjenbrukbar knapp med støtte for:
-
 - primary- og secondary-variant
 - deaktivert tilstand med disabled
 - lastetilstand med isLoading
 - synlig fokusmarkering
 - redusert animasjon ved prefers-reduced-motion
 
-* TextField
+#TextField
 
 Et tekstfelt som kan rendres som enten input eller textarea, med støtte for:
-
 - tilknyttet label
 - hjelpetekst
 - feilmelding
 - markering av ugyldig verdi
 - kobling mellom feltet og tilhørende hjelpe- eller feilmelding
 
-* Modal
+#Modal
 
 Et tilgjengelig dialogvindu med støtte for:
-
 - lukking med Escape
 - lukking via lukkeknapp
 - lukking ved klikk på bakgrunnen
