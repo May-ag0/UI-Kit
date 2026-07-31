@@ -52,7 +52,7 @@ enkelt kontaktskjema.
 # Tilgjengelighetsvalg
 
 | Komponent | Implementasjon                                  | Begrunnelse                                                                 |
-| --------- | ----------------------------------------------- | --------------------------------------------------------------------------- | --- |
+| --------- | ----------------------------------------------- | -----------------------| 
 | Button    | Native `<button>`                               | Gir riktig semantikk, tastaturfokus og støtte for Enter og mellomromstasten |
 | Button    | `aria-busy` ved lasting                         | Informerer skjermlesere om at en handling pågår                             |
 | TextField | `label` koblet til feltet med `htmlFor` og `id` | Gjør at klikk på labelen fokuserer feltet                                   |
