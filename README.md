@@ -6,7 +6,7 @@ Prosjektet inneholder komponentene Button, TextField og Modal, samt en enkel dem
 
 # Formål
 
-Jeg utviklet dette prosjektet for å øve på og demonstrere områder som ikke har kommet like tydelig frem i tidligere prosjekter:
+Jeg utviklet dette prosjektet for å øve på og demonstrere testing og universell utforming: 
 
 - automatiserte komponenttester
 - tastaturnavigasjon
