@@ -4,7 +4,7 @@ Et lite og gjenbrukbart komponentbibliotek bygget med React og TypeScript. Kompo
 
 Prosjektet inneholder komponentene Button, TextField og Modal, samt en enkel demoside som viser hvordan de kan brukes sammen i et kontaktskjema.
 
-## Formål
+# Formål
 
 Jeg utviklet dette prosjektet for å øve på og demonstrere områder som ikke har kommet like tydelig frem i tidligere prosjekter:
 
@@ -16,9 +16,9 @@ Jeg utviklet dette prosjektet for å øve på og demonstrere områder som ikke h
 
 Målet har vært å bygge komponenter som ikke bare fungerer visuelt, men som også kan brukes av personer som navigerer med tastatur eller benytter skjermleser.
 
-## Komponenter
+# Komponenter
 
-#Button
+## Button
 
 En gjenbrukbar knapp med støtte for:
 - primary- og secondary-variant
@@ -27,7 +27,7 @@ En gjenbrukbar knapp med støtte for:
 - synlig fokusmarkering
 - redusert animasjon ved prefers-reduced-motion
 
-#TextField
+## TextField
 
 Et tekstfelt som kan rendres som enten input eller textarea, med støtte for:
 - tilknyttet label
@@ -36,7 +36,7 @@ Et tekstfelt som kan rendres som enten input eller textarea, med støtte for:
 - markering av ugyldig verdi
 - kobling mellom feltet og tilhørende hjelpe- eller feilmelding
 
-#Modal
+## Modal
 
 Et tilgjengelig dialogvindu med støtte for:
 - lukking med Escape
@@ -49,7 +49,7 @@ Et tilgjengelig dialogvindu med støtte for:
 En liten demo-side (`src/App.tsx`) viser komponentene brukt sammen i et
 enkelt kontaktskjema.
 
-## Tilgjengelighetsvalg
+# Tilgjengelighetsvalg
 
 | Komponent | Implementasjon                                  | Begrunnelse                                                                 |
 | --------- | ----------------------------------------------- | --------------------------------------------------------------------------- | --- |
@@ -61,21 +61,21 @@ enkelt kontaktskjema.
 | Modal     | Fokusfelle                                      | Holder tastaturfokuset inne i modalen                                       |
 | Alle      | Synlig `:focus-visible`                         | Viser tastaturbrukeren hvilket element som har fokus                        |     |
 
-## Komme i gang
+# Komme i gang
 
 npm install
 npm run dev # starter demo-siden lokalt
 npm test # kjører alle tester
 npm run test:coverage
 
-## Teknologier
+# Teknologier
 
 - React 18 + TypeScript
 - Vite
 - Jest + React Testing Library
 - @testing-library/user-event
 
-## Videre arbeid
+# Videre arbeid
 
 Kandidater til videre utvikling: Storybook for visuell dokumentasjon av
 komponentene, samt flere komponenter (Accordion, Card, Select).
