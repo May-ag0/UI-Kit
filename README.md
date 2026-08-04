@@ -63,13 +63,13 @@ enkelt kontaktskjema.
 
 # Komme i gang
 
-npm install
+- npm install
 
-npm run dev # starter demo-siden lokalt
+- npm run dev
 
-npm test # kjører alle tester
+- npm test
 
-npm run test:coverage
+- npm run test:coverage
 
 # Teknologier
 
