@@ -77,5 +77,5 @@ npm run test:coverage
 
 # Videre arbeid
 
-Kandidater til videre utvikling: Storybook for visuell dokumentasjon av
-komponentene, samt flere komponenter (Accordion, Card, Select).
+Videre utvikling: Storybook for visuell dokumentasjon av
+komponentene, samt flere komponenter. 
