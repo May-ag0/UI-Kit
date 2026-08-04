@@ -64,8 +64,11 @@ enkelt kontaktskjema.
 # Komme i gang
 
 npm install
+
 npm run dev # starter demo-siden lokalt
+
 npm test # kjører alle tester
+
 npm run test:coverage
 
 # Teknologier
